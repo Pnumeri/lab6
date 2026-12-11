@@ -4,6 +4,8 @@
 # Purpose: To demonstrate user variables.
 # Usage: ./user-variables.bash
 #
+age=43
+readonly age
 
 # Using the read command, prompt the user to enter their full name. Store the input in a variable called name
 read -p "Enter your Full Name: " name
